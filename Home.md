@@ -34,10 +34,28 @@ This is a diagram of the filters run:
 
 [[https://github.com/letyrodridc/soccer_players_detector/blob/master/imgs/process.png|alt=fans]]
 
+
+## Results
+
+- Nice detection:
+
+[[https://github.com/letyrodridc/soccer_players_detector/blob/master/imgs/aceptable.png|alt=ok]]
+
+- Players on the edges aren't detected (needs improvement)
+
+[[https://github.com/letyrodridc/soccer_players_detector/blob/master/imgs/jugadoresenbordes.png|alt=soso]]
+
+- Noisy animations
+
+[[https://github.com/letyrodridc/soccer_players_detector/blob/master/imgs/molestaanimacion.png|alt=soso]]
+
+- Noisy little papers in field
+
+[[https://github.com/letyrodridc/soccer_players_detector/blob/master/imgs/molestospapelitos.png|alt=soso]]
+
 For more detail information about each filter implementation refers to (in Spanish):
 
 [[https://github.com/letyrodridc/soccer_players_detector/blob/master/ORGA2-TP_FINAL_LRODRIGUEZ-INFORME-v2.pdf]]
-
 
 
 
