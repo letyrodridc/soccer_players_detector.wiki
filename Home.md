@@ -34,7 +34,14 @@ This is a diagram of the filters run:
 
 [[https://github.com/letyrodridc/soccer_players_detector/blob/master/imgs/process.png|alt=fans]]
 
+## All process achieved in time
 
+The main goal is to detect players in just a frame of time. For a 25 FPS video, the players detection should take less than 40 ms. 
+
+For example, this is the graph of time taken for each frame in the sample video: 
+
+[[https://github.com/letyrodridc/soccer_players_detector/blob/master/imgs/times.png|alt=time]]
+ 
 ## Results
 
 - Nice detection:
